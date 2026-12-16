@@ -1,0 +1,69 @@
+# Dependencies
+node_modules/
+
+# Frontend and Python build output
+/frontend/dist/
+/backend/target/
+/ai-service/build/
+/ai-service/dist/
+/ai-service/*.egg-info/
+
+# Python environments and caches
+.venv/
+venv/
+env/
+ENV/
+.tox/
+.nox/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+*.py[cod]
+.coverage
+.coverage.*
+htmlcov/
+
+# Environment files (examples remain trackable)
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.local
+*.local.*
+
+# IDE and editor files
+.idea/
+.vscode/
+.vs/
+*.iml
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.swp
+*.swo
+*~
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Logs and temporary files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.rej
+tmp/
+temp/
